@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff4f6">
+<meta name="description" content="A little birthday surprise for Rakshi Humaira, with warm wishes from the heart.">
+<title>শুভ জন্মদিন, Rakshi Humaira 🌷</title>
+<style>
+:root{--rose:#b65d78;--deep:#84445c;--ink:#493640;--muted:#806d76;--paper:#fffdfc;--line:#f1d7df}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali","Hind Siliguri",sans-serif;background:radial-gradient(circle at 8% 8%,#ffe2eb 0,transparent 30%),radial-gradient(circle at 92% 28%,#eee5ff 0,transparent 28%),linear-gradient(145deg,#fffaf7,#fff0f4);min-height:100vh}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:860px;margin:auto;padding:16px 14px 48px}
+.hero{min-height:96svh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden}
+.panel,.section{background:#ffffffd9;border:1px solid #fff;border-radius:28px;box-shadow:0 18px 55px #87475b17}
+.panel{width:100%;padding:clamp(30px,7vw,58px) 22px;position:relative;z-index:1}
+.kicker{font-size:12px;letter-spacing:2.5px;color:var(--rose);font-weight:700;text-transform:uppercase}
+.ornament{font-size:30px;margin:18px 0}
+h1{font-size:clamp(38px,9vw,68px);line-height:1.2;color:#a34e69;margin:8px 0 14px;font-weight:750}
+.subtitle{font-size:clamp(16px,3.8vw,19px);line-height:1.9;max-width:610px;margin:auto;color:#765e69}
+.btn{border:0;border-radius:999px;padding:13px 23px;background:linear-gradient(120deg,#d77c93,#a64e6b);color:#fff;font-weight:700;box-shadow:0 9px 24px #a34e6928;margin:22px 5px 0;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #e9b2c1;outline-offset:4px}
+.btn.secondary{background:#fff;color:var(--deep);border:1px solid var(--line);box-shadow:none}
+.section{margin:18px 0;padding:clamp(23px,5vw,34px);scroll-margin-top:15px}
+h2{font-size:clamp(22px,5vw,28px);color:#a34e69;margin:0 0 15px}
+p{font-size:16.5px;line-height:2;margin:10px 0}
+.small{font-size:13px;color:var(--muted)}
+.center{text-align:center}
+.letter{background:linear-gradient(145deg,#fffafb,#fff0f4);border-color:var(--line);text-align:center}
+.big{font-size:46px}
+.sign{font-weight:700;color:#a34e69;margin-top:18px}
+.note{display:none;margin-top:17px;padding:18px;border-radius:18px;background:#fff6f7;border:1px solid #f3dce2;text-align:left}
+.countdown{display:flex;justify-content:center;gap:10px;margin:20px auto 0;flex-wrap:wrap}
+.time{min-width:70px;padding:10px 12px;border-radius:16px;background:#fff4f6;border:1px solid var(--line)}
+.time strong{display:block;font-size:25px;color:var(--deep);font-variant-numeric:tabular-nums}
+.time span{font-size:12px;color:var(--muted)}
+.spark{position:absolute;color:#d88ca0;font-size:25px;opacity:.65;animation:float 5s ease-in-out infinite;pointer-events:none}
+.a{top:12%;left:8%}.b{top:22%;right:8%;animation-delay:1s}.c{bottom:12%;left:13%;animation-delay:2s}.d{bottom:17%;right:12%;animation-delay:1.5s}
+.divider{height:1px;background:linear-gradient(90deg,transparent,#efd1da,transparent);margin:22px 0}
+footer{text-align:center;padding:25px 8px;color:#967e89;font-size:13px}
+#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.piece{position:absolute;top:-20px;width:8px;height:13px;border-radius:3px;animation:fall 3.2s linear forwards}
+@keyframes float{50%{transform:translateY(-13px) rotate(8deg)}}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:.1}}
+@media(max-width:520px){.wrap{padding-inline:11px}.section{padding:23px 18px}.panel{padding:36px 18px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="confetti" aria-hidden="true"></div>
+<main class="wrap">
+<header class="hero">
+<span class="spark a">✿</span><span class="spark b">♡</span><span class="spark c">✧</span><span class="spark d">🌷</span>
+<div class="panel">
+<div class="kicker">A little surprise, made with care</div>
+<div class="ornament">🌸 ✨ 🌸</div>
+<h1>শুভ জন্মদিন<br>Rakshi Humaira</h1>
+<p class="subtitle">তোমার জীবনের নতুন বছরটা ভরে উঠুক শান্তি, সুন্দর মুহূর্ত আর মন খুলে হাসার অনেকগুলো কারণ দিয়ে।</p>
+<div class="countdown" id="countdown" aria-label="Birthday countdown">
+<div class="time"><strong id="days">--</strong><span>দিন</span></div>
+<div class="time"><strong id="hours">--</strong><span>ঘণ্টা</span></div>
+<div class="time"><strong id="minutes">--</strong><span>মিনিট</span></div>
+<div class="time"><strong id="seconds">--</strong><span>সেকেন্ড</span></div>
+</div>
+<button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">তোমার জন্য কিছু কথা 💌</button>
+<p class="small" style="margin-top:20px">১৯ ডিসেম্বর • তোমার বিশেষ দিন</p>
+</div>
+</header>
+
+<section class="section" id="letter">
+<h2>একটু মন থেকে বলা কথা…</h2>
+<p>প্রথমেই বলি—শুভ জন্মদিন, Rakshi! 🌷</p>
+<p>জীবনে সব দিন একরকম হয় না। কিছু দিন খুব সুন্দর কাটে, আবার কিছু দিন থাকে যখন মনটা অকারণেই ভারী হয়ে যায়। তবু আমি চাই, তোমার সামনে আসা দিনগুলো একটু একটু করে সহজ হোক। প্রতিটি সকালে নতুন আশা থাকুক, আর প্রতিটি রাতে থাকুক শান্তিতে ঘুমানোর মতো প্রশান্তি।</p>
+<p>তোমার মুখের হাসিটা যেন ছোটখাটো দুশ্চিন্তার কাছে হার না মানে। নিজের যত্ন নিও, নিজের পছন্দগুলোকে গুরুত্ব দিও, আর কখনো নিজের মূল্যটা ভুলে যেয়ো না। তুমি যেমন, ঠিক তেমনভাবেই সম্মান আর সুন্দর ব্যবহার পাওয়ার যোগ্য।</p>
+<p>আমাদের পরিচয়টা খুব বেশি দিনের নয়। তবু অল্প কিছু কথার মধ্যেও মানুষের প্রতি ভালো লাগা, শ্রদ্ধা আর আন্তরিকতা তৈরি হতে পারে। তোমার সঙ্গে এই পরিচয়টা যেন সবসময় সহজ, স্বাভাবিক আর সুন্দর থাকে—এটাই আমার চাওয়া।</p>
+<p>আল্লাহ তোমাকে সুস্থ রাখুন, নিরাপদে রাখুন। তোমার মনের ভালো ইচ্ছাগুলো পূরণ হোক, আর জীবনে এমন মানুষ ও মুহূর্ত আসুক যেগুলো তোমাকে সত্যিকারের আনন্দ দেবে। আমিন। ❤️</p>
+<p class="sign">আজকের দিনটা মন খুলে উপভোগ করো। অনেক অনেক শুভকামনা রইল।</p>
+</section>
+
+<section class="section letter">
+<div class="big">🎂</div>
+<h2>তোমার জন্য ছোট্ট একটি কার্ড</h2>
+<p><b>Dear Rakshi,</b></p>
+<p>তোমার সকালগুলো হোক আশায় ভরা,<br>দিনগুলো কাটুক স্বস্তি আর আনন্দে,<br>আর রাতগুলো হোক নিশ্চিন্ত ও শান্তির।</p>
+<p>জীবন তোমাকে অনেক সুন্দর কারণ দিক হাসার—আজ, আগামীকাল, আর প্রতিটি নতুন দিনে।</p>
+<p class="sign">Happy Birthday! 🌸</p>
+<button class="btn" id="revealBtn" onclick="revealWish()">শেষে আরও একটি ছোট্ট শুভকামনা</button>
+<div class="note" id="hiddenWish"><p>কখনো কোনো দিন কঠিন মনে হলে মনে রেখো—একটা খারাপ দিন মানেই খারাপ জীবন নয়। সময় বদলায়, দিন বদলায়। নিজের প্রতি একটু কোমল থেকো। তোমার জন্য সামনে অনেক সুন্দর সময় অপেক্ষা করুক। 🌼</p></div>
+</section>
+
+<section class="section center">
+<h2>শেষে শুধু এটুকুই…</h2>
+<p>আজ পছন্দের কিছু খেয়ো, একটু বেশি হাসো, আর নিজের জন্য সুন্দর কিছু সময় রেখো। জন্মদিন বলে কথা—আজকের দিনটা তোমার মতো করেই সুন্দর হোক।</p>
+<div class="divider"></div>
+<p class="sign">ভালো থেকো, নিজের যত্ন নিও। 😊</p>
+<button class="btn secondary" onclick="celebrate()">একটু আনন্দ ছড়িয়ে দিই ✨</button>
+</section>
+<footer>Made with warm wishes • 19 December</footer>
+</main>
+<script>
+function nextBirthday(){
+ const now=new Date();
+ let year=now.getFullYear();
+ let target=new Date(year,11,19,0,0,0);
+ if(now>=target) target=new Date(year+1,11,19,0,0,0);
+ return target;
+}
+const target=nextBirthday();
+function tick(){
+ const diff=Math.max(0,target-new Date());
+ const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff/3600000)%24,minutes:Math.floor(diff/60000)%60,seconds:Math.floor(diff/1000)%60};
+ Object.keys(vals).forEach(k=>document.getElementById(k).textContent=String(vals[k]).padStart(2,'0'));
+ if(diff===0) document.getElementById('countdown').innerHTML='<p class="sign">আজ তোমার দিন! শুভ জন্মদিন, Rakshi! 🎉</p>';
+}
+tick();setInterval(tick,1000);
+function revealWish(){document.getElementById('hiddenWish').style.display='block';document.getElementById('revealBtn').style.display='none';}
+function celebrate(){
+ const root=document.getElementById('confetti');
+ const colors=['#d77c93','#efc2cf','#b9a2d8','#e8c77a','#a9c9b5'];
+ for(let i=0;i<75;i++){
+  const el=document.createElement('i');el.className='piece';
+  el.style.left=Math.random()*100+'vw';el.style.background=colors[i%colors.length];
+  el.style.animationDelay=(Math.random()*.8)+'s';
+  el.style.transform='rotate('+(Math.random()*360)+'deg)';
+  root.appendChild(el);setTimeout(()=>el.remove(),4200);
+ }
+}
+</script>
+</body>
+</html>
